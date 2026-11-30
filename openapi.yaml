@@ -2,9 +2,9 @@ openapi: 3.0.4
 info:
   title: Tense Converter
   description: >-
-    Tense Converter rewrites text into past or future tense. Submit any passage
-    with your chosen target tense to receive the transformed wording and a flag
-    indicating whether the text changed.
+    Tense Converter rewrites text into past, present or future tense. Submit any
+    passage with your chosen target tense to receive the transformed wording and
+    a flag indicating whether the text changed.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -20,7 +20,7 @@ paths:
   /v1/tenseconverter:
     post:
       summary: Tense Converter
-      description: Convert text to past or future tense
+      description: Convert text to past, present or future tense
       operationId: tenseconverter
       parameters: []
       responses:
@@ -62,10 +62,10 @@ paths:
               properties:
                 text:
                   type: string
-                  description: The text to convert to past or future tense
+                  description: The text to convert to past, present or future tense
                 tense:
                   type: string
-                  description: The tense to convert the text to
+                  description: 'The tense to convert the text to: past, present or future'
               required:
                 - text
 components:

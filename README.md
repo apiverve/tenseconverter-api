@@ -1,6 +1,6 @@
 # [Tense Converter API](https://apiverve.com/marketplace/tenseconverter?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Tense Converter rewrites text into past or future tense. Submit any passage with your chosen target tense to receive the transformed wording and a flag indicating whether the text changed.
+Tense Converter rewrites text into past, present or future tense. Submit any passage with your chosen target tense to receive the transformed wording and a flag indicating whether the text changed.
 
 The Tense Converter API provides a simple, reliable way to integrate tense converter functionality into your applications. Built for developers who need production-ready tense converter capabilities without the complexity of building from scratch.
 
