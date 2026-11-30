@@ -1,0 +1,16 @@
+name: apiverve_tenseconverter
+description: "Tense Converter rewrites text into past, present or future tense. Submit any passage with your chosen target tense to receive the transformed wording and a flag indicating whether the text changed."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/tenseconverter?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/tenseconverter-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
