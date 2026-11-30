@@ -11,13 +11,13 @@ namespace APIVerve.API.TenseConverter
     public class TenseConverterQueryOptions
     {
         /// <summary>
-        /// The text to convert to past or future tense
+        /// The text to convert to past, present or future tense
         /// </summary>
         [JsonProperty("text")]
         public string Text { get; set; }
 
         /// <summary>
-        /// The tense to convert the text to
+        /// The tense to convert the text to: past, present or future
         /// </summary>
         [JsonProperty("tense")]
         public string Tense { get; set; }
